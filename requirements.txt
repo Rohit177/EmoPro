@@ -1,0 +1,7 @@
+ultralytics
+deepface
+streamlit
+opencv-python-headless
+tf-keras
+pillow
+numpy
