@@ -1,0 +1,2 @@
+# EmoPro
+Emotional detection system
